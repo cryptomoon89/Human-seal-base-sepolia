@@ -28,11 +28,12 @@ HumanSeal is a futuristic, cyber-themed Web3 security protocol that provides hum
 
 ### 🌐 Online Demo
 
-**Live Application**: [https://humanseal.xyz](https://humanseal.xyz) *(Deploy URL here)*
+**Live Application**: [https://humanseal.xyz](https://humanseal.xyz) _(Deploy URL here)_
 
 ## 🚀 Features
 
 ### ✨ Cyber-Themed UI/UX
+
 - **Futuristic Design**: Dark theme with neon cyan, purple, and pink accents
 - **Custom Fonts**: Orbitron for headers, JetBrains Mono for code/UI
 - **Animations**: Floating particles, matrix rain, glowing effects, scan lines
@@ -40,6 +41,7 @@ HumanSeal is a futuristic, cyber-themed Web3 security protocol that provides hum
 - **Responsive**: Works perfectly on desktop, tablet, and mobile
 
 ### 🔐 Core Security Features
+
 - **Human Verification System (HVS)**: Biometric + CAPTCHA + behavioral analysis
 - **Anti-Drain Protection (ADL)**: Smart contract vault with security monitoring
 - **Emergency Recovery Protocol (RHP)**: Asset recovery after security incidents
@@ -47,6 +49,7 @@ HumanSeal is a futuristic, cyber-themed Web3 security protocol that provides hum
 - **Soulbound NFTs**: Non-transferable verification certificates
 
 ### 🌐 Web3 Integration
+
 - **Base Sepolia Network**: Fully configured for testnet
 - **MetaMask Compatible**: Seamless wallet connection
 - **Smart Contracts**: HumanSealVerifier, AntiDrainVault, UtilityToken
@@ -55,6 +58,7 @@ HumanSeal is a futuristic, cyber-themed Web3 security protocol that provides hum
 ## 🛠️ Installation & Setup
 
 ### Prerequisites
+
 - **Node.js 18+** (recommended: 20.x)
 - **pnpm** (package manager)
 - **MetaMask** browser extension
@@ -63,31 +67,35 @@ HumanSeal is a futuristic, cyber-themed Web3 security protocol that provides hum
 ### Step-by-Step Setup
 
 1. **Clone or Extract Project**:
+
    ```bash
    # If cloning from Git
-   git clone https://github.com/humanseal/protocol
+   git clone https://github.com/cryptomoon89/Human-seal-base-sepolia
    cd humanseal
-   
+
    # Or extract from ZIP file
    unzip humanseal.zip
    cd humanseal
    ```
 
 2. **Install Dependencies**:
+
    ```bash
    pnpm install
    ```
 
 3. **Configure Environment** (Optional):
+
    ```bash
    # Copy environment template
    cp .env.example .env
-   
+
    # Edit with your settings (optional)
    nano .env
    ```
 
 4. **Start Development Server**:
+
    ```bash
    pnpm dev
    ```
@@ -100,11 +108,13 @@ HumanSeal is a futuristic, cyber-themed Web3 security protocol that provides hum
 ## 🎮 How to Use
 
 ### 1. 🚀 Launch Experience
+
 - **Intro Sequence**: Enjoy the futuristic boot-up animation
 - **Cyber Interface**: Navigate the Matrix-inspired UI
 - **Wallet Connection**: Connect MetaMask to Base Sepolia
 
 ### 2. 🔐 Human Verification
+
 - **Visit**: Navigate to "VERIFY" section
 - **Get Tokens**: Request free HST tokens from faucet
 - **Complete CAPTCHA**: Solve mathematical challenges
@@ -112,12 +122,14 @@ HumanSeal is a futuristic, cyber-themed Web3 security protocol that provides hum
 - **Mint NFT**: Receive your soulbound verification certificate
 
 ### 3. 🛡️ Activate Protection
+
 - **Visit**: Navigate to "PROTECT" section
 - **Create Vault**: Deploy your secure smart contract vault
 - **Configure Security**: Enable protection features
 - **Monitor Activity**: Track transactions and security status
 
 ### 4. 🚨 Emergency Recovery
+
 - **Visit**: Navigate to "RECOVER" section
 - **Threat Detection**: System analyzes security incidents
 - **Emergency Freeze**: Instantly freeze compromised wallet
@@ -126,6 +138,7 @@ HumanSeal is a futuristic, cyber-themed Web3 security protocol that provides hum
 ## 🏗️ Development
 
 ### Available Scripts
+
 ```bash
 pnpm dev          # Start development server (port 8080)
 pnpm build        # Build for production
@@ -136,6 +149,7 @@ pnpm format.fix   # Format code with Prettier
 ```
 
 ### Project Structure
+
 ```
 humanseal/
 ├── client/                 # React frontend
@@ -161,6 +175,7 @@ humanseal/
 ```
 
 ### Tech Stack
+
 - **Frontend**: React 18 + TypeScript + Vite
 - **Styling**: TailwindCSS + Custom Cyber Theme
 - **Fonts**: Orbitron + JetBrains Mono
@@ -172,26 +187,25 @@ humanseal/
 ## 🎨 Cyber Theme Details
 
 ### Design Philosophy
+
 - **Cyberpunk Aesthetic**: Dark backgrounds with neon highlights
 - **Futuristic Typography**: Orbitron for impact, JetBrains Mono for data
 - **Interactive Elements**: Glowing borders, particle effects, animations
 - **Matrix Inspiration**: Scan lines, digital rain, holographic overlays
 
 ### Color Palette
+
 ```css
 /* Primary Colors */
---primary: 180 100% 50%      /* Neon Cyan */
---accent: 240 100% 60%       /* Electric Blue */
---cyber-purple: 270 100% 60% /* Neon Purple */
---cyber-pink: 330 100% 60%   /* Cyber Pink */
---cyber-green: 120 100% 50%  /* Matrix Green */
-
-/* Background */
---background: 220 27% 4%     /* Deep Dark Blue */
---card: 220 27% 6%           /* Dark Card Background */
+--primary: 180 100% 50% /* Neon Cyan */ --accent: 240 100% 60%
+  /* Electric Blue */ --cyber-purple: 270 100% 60% /* Neon Purple */
+  --cyber-pink: 330 100% 60% /* Cyber Pink */ --cyber-green: 120 100% 50%
+  /* Matrix Green */ /* Background */ --background: 220 27% 4%
+  /* Deep Dark Blue */ --card: 220 27% 6% /* Dark Card Background */;
 ```
 
 ### Animations
+
 - **Particles**: Floating cyber particles
 - **Matrix Rain**: Cascading digital effects
 - **Glow Effects**: Neon component highlighting
@@ -201,15 +215,18 @@ humanseal/
 ## 📱 Device Support
 
 ### Desktop
+
 - **Windows**: Chrome, Firefox, Edge
 - **macOS**: Chrome, Firefox, Safari
 - **Linux**: Chrome, Firefox
 
 ### Mobile
+
 - **iOS**: Safari, Chrome Mobile
 - **Android**: Chrome Mobile, Samsung Internet
 
 ### Wallet Support
+
 - **MetaMask**: Primary (Desktop & Mobile)
 - **WalletConnect**: Via MetaMask
 - **Hardware Wallets**: Ledger, Trezor (through MetaMask)
@@ -217,6 +234,7 @@ humanseal/
 ## 🌐 Deployment
 
 ### Production Build
+
 ```bash
 # Build application
 pnpm build
@@ -229,6 +247,7 @@ pnpm start
 ```
 
 ### Hosting Options
+
 1. **Netlify** (Recommended)
    - Connect Git repository
    - Auto-deploy on push
@@ -245,6 +264,7 @@ pnpm start
    - Set up HTTPS and security headers
 
 ### Environment Variables
+
 ```bash
 # Optional configuration
 VITE_APP_NAME=HumanSeal
@@ -255,6 +275,7 @@ VITE_CHAIN_ID=84532
 ## 🔧 Configuration
 
 ### Network Setup (Base Sepolia)
+
 ```javascript
 {
   chainId: '0x14a34', // 84532
@@ -270,18 +291,20 @@ VITE_CHAIN_ID=84532
 ```
 
 ### Smart Contract Addresses
+
 ```javascript
 // Base Sepolia Testnet
 export const CONTRACT_ADDRESSES = {
-  HUMAN_SEAL_VERIFIER: '0x742d35Cc6C4165C3e3C1c65497FcF3d2Ae7Ea123',
-  ANTI_DRAIN_VAULT: '0x891fB54E6C7b0F3b43bE7a8f4a3e2e8D5c6F7A89',
-  UTILITY_TOKEN: '0x123aB4Cd5E6f7A8b9C0d1E2F3a4B5c6D7e8F9012'
+  HUMAN_SEAL_VERIFIER: "0x742d35Cc6C4165C3e3C1c65497FcF3d2Ae7Ea123",
+  ANTI_DRAIN_VAULT: "0x891fB54E6C7b0F3b43bE7a8f4a3e2e8D5c6F7A89",
+  UTILITY_TOKEN: "0x123aB4Cd5E6f7A8b9C0d1E2F3a4B5c6D7e8F9012",
 };
 ```
 
 ## 🧪 Testing
 
 ### Manual Testing Checklist
+
 - [ ] **Homepage loads** with cyber theme
 - [ ] **Intro sequence** plays on first visit
 - [ ] **Wallet connection** to Base Sepolia works
@@ -293,6 +316,7 @@ export const CONTRACT_ADDRESSES = {
 - [ ] **Animations** and effects render properly
 
 ### Automated Testing
+
 ```bash
 # Run test suite
 pnpm test
@@ -324,6 +348,7 @@ A: Disable hardware acceleration in browser settings
 A: Delete `node_modules` and run `pnpm install` again
 
 ### Performance Tips
+
 - Use Chrome or Firefox for best performance
 - Ensure good internet connection for font loading
 - Close unnecessary browser tabs
@@ -347,6 +372,7 @@ We welcome contributions! Please see our [Contributing Guide](CONTRIBUTING.md) f
 ## 🎉 Ready to Launch!
 
 HumanSeal is production-ready with:
+
 - ✅ Complete cyber-themed UI/UX
 - ✅ Full Web3 integration
 - ✅ All security features implemented
@@ -360,7 +386,7 @@ HumanSeal is production-ready with:
 
 **🛡️ PROTECTING WALLETS • EMPOWERING HUMANS 🛡️**
 
-*Built with ❤️ and neon dreams by the HumanSeal Team*
+_Built with ❤️ and neon dreams by the HumanSeal Team_
 
 [Website](https://humanseal.xyz) • [Documentation](https://docs.humanseal.xyz) • [Discord](https://discord.gg/humanseal) • [Twitter](https://twitter.com/HumanSealHQ)
 
